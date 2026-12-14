@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Etiqueta IMG</title>
+</head>
+<body>
+
+    <h1>1. Nombre de la etiqueta</h1>
+    <p>La etiqueta se llama &lt;img&gt;.</p>
+
+    <h1>2. ¿Para qué sirve?</h1>
+    <p>
+        La etiqueta img sirve para insertar imágenes en una página web, como fotografías, dibujos o ilustraciones. Permite mostrar contenido visual para que la página sea más atractiva y fácil de entender.
+    </p>
+
+    <p>
+        Para funcionar necesita principalmente el atributo src, que indica dónde está guardada la imagen, y el atributo alt, que ofrece una descripción de ella. El src es necesario para localizar y mostrar la imagen, mientras que el alt ayuda a las personas que utilizan lectores de pantalla y permite mostrar una descripción si la imagen no carga.
+    </p>
+
+    <h1>3. Sintaxis básica</h1>
+    <p>
+         La etiqueta img se escribe con los símbolos < y > y no necesita una etiqueta de cierre. Para funcionar correctamente utiliza principalmente dos atributos: src y alt. El atributo src indica la ruta de la imagen y el atributo alt proporciona una descripción de ella.
+    </p>
+
+    <p>
+        Su sintaxis básica es: <img src="imagen.jpg" alt="Descripción de la imagen">. Ambos atributos se escriben dentro de la etiqueta img, separados por un espacio y con sus valores entre comillas.
+    </p>
+    <p>&lt;img src="imagen.jpg" alt="Descripción"&gt;</p>
+
+    <h1>4. Ejemplo de código</h1>
+    <pre>
+&lt;img src="perro.jpg" alt="Un perro"&gt;
+    </pre>
+
+    <h1>5. Resultado visual</h1>
+    <img src="https://get.pxhere.com/photo/grass-lawn-game-play-dog-animal-cute-canine-summer-pet-small-park-mammal-playing-ball-vertebrate-adorable-terrier-doggy-purebred-pedigree-dog-playing-dogs-playing-cairn-terrier-dog-like-mammal-dog-breed-group-west-highland-white-terrier-berger-blanc-suisse-622253.jpg"
+         alt="Un perro jugando en el parque" width="300" height="180">
+
+    <h1>6. Buenas prácticas</h1>
+    <ul>
+        <li>Utilizar imágenes de buena calidad.</li>
+        <li>Añadir siempre el atributo alt.</li>
+        <li>Usar nombres claros para los archivos.</li>
+        <li>No utilizar imágenes demasiado grandes.</li>
+    </ul>
+
+</body>
+</html>
